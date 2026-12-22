@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Koi</title>
+<meta name="description" content="A koi pool carved in marble, for iPhone and iPad.">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<style>
+:root{--marble:#e8e7e4;--water:#0b1426;--bronze:#a8773f;--ink:#14161b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--water);-webkit-text-size-adjust:100%}
+body{font:18px/1.55 "Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;color:var(--marble);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.22em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+h1,h2,h3{font-family:Didot,"Bodoni 72","Bodoni Moda",Georgia,serif;font-weight:700;line-height:.92;letter-spacing:-.015em}
+footer{display:flex;flex-wrap:wrap;gap:.6em 2em;padding:3rem 5vw;font-size:.9rem;border-top:1px solid #ffffff22}
+footer p{margin-right:auto}
+
+.door{position:relative;height:100vh;height:100svh;min-height:520px;overflow:hidden;background:var(--water)}
+.door video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.door svg.cut{position:absolute;left:4vw;right:4vw;top:12%;bottom:24%;width:92vw;height:64%;overflow:visible}
+.door .line{position:absolute;left:4vw;right:4vw;bottom:5vh;display:flex;justify-content:space-between;align-items:end;gap:1.5rem;color:var(--ink);font-size:clamp(1rem,1.7vw,1.35rem)}
+.door .soon{font-style:italic;text-align:right}
+.hold{position:absolute;right:4vw;top:2.5vh;background:none;border:1px solid var(--ink);color:var(--ink);font:inherit;font-size:.8rem;padding:.25em .9em;cursor:pointer}
+.dusk{position:relative;height:110vh;min-height:560px}
+.dusk img{width:100%;height:100%;object-fit:cover}
+.dusk h2{position:absolute;left:3vw;bottom:2vh;font-size:clamp(4rem,15vw,15rem);text-shadow:0 2px 40px #000a}
+@media(max-aspect-ratio:4/5){.door svg.cut{left:50%;right:auto;top:43%;bottom:auto;width:70vh;width:70svh;height:92vw;transform:translate(-50%,-50%) rotate(-90deg)}}
+.say{display:grid;grid-template-columns:repeat(12,1fr);column-gap:2vw;padding:14vh 5vw;align-items:start}
+.say img{width:100%;box-shadow:0 30px 60px #0008}
+.say h2{font-size:clamp(3rem,8vw,8rem)}
+.say p{margin-top:1.4rem;max-width:30ch}
+.a{grid-column:1/8}.b{grid-column:8/13;padding-top:22vh}
+.c{grid-column:2/6;margin-top:16vh}.d{grid-column:7/13;margin-top:-4vh}
+.e{grid-column:1/7;margin-top:18vh}.f{grid-column:8/12;margin-top:30vh}
+@media(max-width:760px){
+ .door .line{flex-direction:column;align-items:start;gap:.3rem}.door .soon{text-align:left}
+ .say{display:block;padding:9vh 6vw}.say>*+*{margin-top:3rem}.b,.c,.d,.e,.f{padding-top:0;margin-top:3rem}
+}
+</style>
+</head>
+<body>
+<section class="door">
+<video autoplay muted loop playsinline preload="auto" poster="assets/pool.jpg" aria-hidden="true"><source src="assets/pool.mp4" type="video/mp4"></video>
+<svg class="cut" viewBox="0 0 1000 588" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="name">
+<title id="name">Maison Koi</title>
+<mask id="m" maskUnits="userSpaceOnUse" x="-4000" y="-4000" width="9000" height="9000"><rect x="-4000" y="-4000" width="9000" height="9000" fill="#fff"/><g fill="#000"><path transform="translate(-8.00 174.04) scale(2.3518)" d="M3.4 -71.2L3.4 -69.8L12.6 -69.8L12.6 -1.4L3.4 -1.4L3.4 0.0L23.4 0.0L23.4 -1.4L14.2 -1.4L14.2 -69.8L14.4 -69.8L39.1 0.0L40.7 0.0L65.3 -69.8L65.5 -69.8L65.5 -1.4L56.4 -1.4L56.4 0.0L89.2 0.0L89.2 -1.4L80.0 -1.4L80.0 -69.8L89.2 -69.8L89.2 -71.2L64.2 -71.2L46.6 -21.4L46.4 -21.4L29.1 -71.2ZM122.9 -56.9L134.7 -29.6L111.7 -29.6ZM90.1 -1.4L90.1 0.0L109.0 0.0L109.0 -1.4L100.1 -1.4L111.2 -28.2L135.2 -28.2L146.8 -1.4L137.5 -1.4L137.5 0.0L171.1 0.0L171.1 -1.4L162.5 -1.4L131.0 -74.0L128.3 -74.0L98.5 -1.4ZM172.4 -71.2L172.4 -69.8L181.6 -69.8L181.6 -1.4L172.4 -1.4L172.4 0.0L205.3 0.0L205.3 -1.4L196.1 -1.4L196.1 -69.8L205.3 -69.8L205.3 -71.2ZM215.5 -22.2L215.5 0.0L217.1 0.0Q217.6 -1.4 218.2 -1.9Q218.8 -2.3 220.2 -2.3Q221.2 -2.3 223.2 -1.7Q225.3 -1.1 227.9 -0.5Q230.6 0.2 233.6 0.8Q236.7 1.4 239.8 1.4Q246.0 1.4 251.0 -0.6Q256.1 -2.5 259.8 -5.8Q263.4 -9.1 265.4 -13.5Q267.4 -17.9 267.4 -22.8Q267.4 -27.8 265.6 -31.2Q263.7 -34.6 260.7 -37.0Q257.7 -39.4 253.8 -41.0Q250.0 -42.5 245.9 -43.8Q241.9 -45.1 238.0 -46.3Q234.2 -47.5 231.2 -49.2Q228.2 -50.8 226.3 -53.1Q224.5 -55.4 224.5 -58.9Q224.5 -61.2 225.6 -63.4Q226.7 -65.6 228.8 -67.4Q230.9 -69.2 233.9 -70.3Q237.0 -71.4 241.0 -71.4Q245.9 -71.4 249.1 -69.7Q252.3 -68.0 254.4 -65.2Q256.5 -62.5 257.9 -59.1Q259.2 -55.7 260.4 -52.2L261.7 -52.2L261.7 -71.2L260.1 -71.2Q259.6 -70.0 259.1 -69.5Q258.7 -69.1 257.3 -69.1Q256.1 -69.1 254.6 -69.7Q253.2 -70.3 251.3 -71.0Q249.4 -71.6 246.9 -72.2Q244.4 -72.8 241.1 -72.8Q235.9 -72.8 231.4 -71.0Q227.0 -69.3 223.8 -66.5Q220.6 -63.6 218.8 -59.9Q217.0 -56.2 217.0 -52.2Q217.0 -46.8 218.8 -43.2Q220.5 -39.6 223.4 -37.1Q226.3 -34.7 230.0 -33.1Q233.7 -31.6 237.6 -30.5Q241.5 -29.3 245.2 -28.2Q248.9 -27.1 251.8 -25.5Q254.7 -23.9 256.4 -21.5Q258.2 -19.1 258.2 -15.4Q258.2 -13.4 257.4 -10.8Q256.6 -8.1 254.6 -5.7Q252.7 -3.3 249.3 -1.7Q245.9 0.0 240.6 0.0Q239.1 0.0 237.3 -0.1Q235.6 -0.1 233.6 -0.7Q231.7 -1.2 229.5 -2.4Q227.4 -3.6 225.1 -5.9Q223.0 -7.9 221.5 -10.2Q220.1 -12.6 219.1 -14.9Q218.2 -17.1 217.7 -19.1Q217.2 -21.0 217.0 -22.2ZM294.5 -35.4Q294.5 -43.3 295.2 -49.9Q295.9 -56.5 298.1 -61.3Q300.3 -66.1 304.5 -68.8Q308.7 -71.4 315.7 -71.4Q323.2 -71.4 327.4 -68.5Q331.7 -65.7 333.8 -60.9Q335.9 -56.0 336.4 -49.7Q336.8 -43.3 336.8 -36.3Q336.8 -28.5 336.2 -21.9Q335.7 -15.2 333.6 -10.4Q331.5 -5.5 327.3 -2.8Q323.1 0.0 315.7 0.0Q310.1 0.0 306.1 -1.6Q302.0 -3.2 299.4 -7.2Q296.9 -11.3 295.7 -18.2Q294.5 -25.0 294.5 -35.4ZM278.2 -35.4Q278.2 -27.6 281.3 -20.9Q284.4 -14.2 289.6 -9.2Q294.7 -4.3 301.5 -1.5Q308.3 1.4 315.7 1.4Q323.2 1.4 329.9 -1.6Q336.7 -4.5 341.9 -9.6Q347.0 -14.7 350.1 -21.5Q353.1 -28.2 353.1 -35.7Q353.1 -44.3 349.9 -51.2Q346.6 -58.0 341.4 -62.8Q336.1 -67.6 329.4 -70.2Q322.6 -72.8 315.7 -72.8Q309.3 -72.8 302.6 -70.2Q295.9 -67.5 290.5 -62.6Q285.1 -57.7 281.6 -50.8Q278.2 -43.9 278.2 -35.4ZM360.7 -71.2L360.7 -69.8L369.9 -69.8L369.9 -1.4L360.7 -1.4L360.7 0.0L380.7 0.0L380.7 -1.4L371.5 -1.4L371.5 -64.1L371.7 -64.1L416.7 0.0L419.4 0.0L419.4 -69.8L428.6 -69.8L428.6 -71.2L408.6 -71.2L408.6 -69.8L417.8 -69.8L417.8 -23.6L417.6 -23.6L384.3 -71.2Z"/><path transform="translate(-21.68 581.17) scale(5.1626)" d="M4.2 -71.2L4.2 -69.8L13.4 -69.8L13.4 -1.4L4.2 -1.4L4.2 0.0L37.1 0.0L37.1 -1.4L27.9 -1.4L27.9 -36.4L28.7 -36.4L55.3 -1.4L46.3 -1.4L46.3 0.0L79.7 0.0L79.7 -1.4L73.5 -1.4L38.9 -46.4L61.2 -69.8L69.2 -69.8L69.2 -71.2L49.2 -71.2L49.2 -69.8L59.3 -69.8L28.7 -37.8L27.9 -37.8L27.9 -69.8L37.1 -69.8L37.1 -71.2ZM98.3 -35.4Q98.3 -43.3 99.0 -49.9Q99.7 -56.5 101.9 -61.3Q104.1 -66.1 108.3 -68.8Q112.5 -71.4 119.5 -71.4Q127.0 -71.4 131.2 -68.5Q135.5 -65.7 137.6 -60.9Q139.7 -56.0 140.2 -49.7Q140.6 -43.3 140.6 -36.3Q140.6 -28.5 140.1 -21.9Q139.5 -15.2 137.4 -10.4Q135.3 -5.5 131.1 -2.8Q126.9 0.0 119.5 0.0Q113.9 0.0 109.9 -1.6Q105.8 -3.2 103.3 -7.2Q100.7 -11.3 99.5 -18.2Q98.3 -25.0 98.3 -35.4ZM82.0 -35.4Q82.0 -27.6 85.1 -20.9Q88.2 -14.2 93.4 -9.2Q98.5 -4.3 105.3 -1.5Q112.1 1.4 119.5 1.4Q127.0 1.4 133.8 -1.6Q140.5 -4.5 145.7 -9.6Q150.8 -14.7 153.9 -21.5Q156.9 -28.2 156.9 -35.7Q156.9 -44.3 153.7 -51.2Q150.4 -58.0 145.2 -62.8Q139.9 -67.6 133.2 -70.2Q126.4 -72.8 119.5 -72.8Q113.1 -72.8 106.4 -70.2Q99.7 -67.5 94.3 -62.6Q88.9 -57.7 85.5 -50.8Q82.0 -43.9 82.0 -35.4ZM165.0 -71.2L165.0 -69.8L174.2 -69.8L174.2 -1.4L165.0 -1.4L165.0 0.0L197.9 0.0L197.9 -1.4L188.7 -1.4L188.7 -69.8L197.9 -69.8L197.9 -71.2Z"/></g></mask>
+<rect x="-4000" y="-4000" width="9000" height="9000" fill="#e8e7e4" mask="url(#m)"/>
+</svg>
+<h1 style="position:absolute;clip-path:inset(50%)">Maison Koi</h1>
+<button class="hold" type="button">Still the water</button>
+<div class="line"><p>A koi pool carved in marble, for iPhone and iPad.</p><p class="soon">Coming soon to the App Store</p></div>
+</section>
+
+<section class="dusk">
+<picture><source media="(max-aspect-ratio: 4/5)" srcset="assets/dusk-tall.jpg"><img src="assets/dusk-wide.jpg" alt="The pool at lantern dusk, seen from the terrace of a manor garden"></picture>
+<h2>No score.</h2>
+</section>
+
+<section class="say">
+<img class="a" loading="lazy" src="assets/1-pool.jpg" alt="Koi and giant lily pads over a blue mosaic floor">
+<div class="b"><h2>Touch the water.</h2><p>They bolt, with a splash. Tap again before the first has faded and the splashes pile up.</p></div>
+<img class="c" loading="lazy" src="assets/3-pads.jpg" alt="A marble slate for choosing how many lily pads and how large">
+<img class="d" loading="lazy" src="assets/2-coping.jpg" alt="Carved marble coping and a corner rosette">
+<div class="e"><h2>Four rosettes. Four slates.</h2><p>Find one in each corner. They set the fish, their colours, the lily pads, the stonework and the sound.</p></div>
+<img class="f" loading="lazy" src="assets/4-koi.jpg" alt="The koi slate, with colour, number and size choices">
+<div class="c"><h2>Weather.</h2><p>A gust crosses the pool now and then. You hear it as the pads start to sway.</p></div>
+<div class="d" style="margin-top:16vh"><h2>No ads.<br>No account.</h2><p>Sound has its own sliders for water and music. Slide either to nothing and it is off.</p></div>
+</section>
+<script>
+const v=document.querySelector("video"),b=document.querySelector(".hold");
+const label=()=>b.textContent=v.paused?"Stir the water":"Still the water";
+v.addEventListener("play",label);v.addEventListener("pause",label);
+b.onclick=()=>v.paused?v.play():v.pause();
+if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause()}
+label();
+</script>
+<footer><p>© 2026 Art Monk Studios</p><a href="./">Maison Koi</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></footer>
+</body>
+</html>
