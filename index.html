@@ -75,6 +75,17 @@ h1,h2,p,figure { margin: 0; }
 .footer a { text-decoration: none; }
 .footer a:hover { text-decoration: underline; }
 .principles { color: var(--ink); font-size: 13px; letter-spacing: .01em; }
+.hero-join { margin-top: 14px; font-size: 14px; }
+.beta { padding: clamp(56px,7vw,96px) 24px; text-align: center; }
+.beta h2 { font: 400 clamp(28px,3.4vw,44px)/1.2 var(--serif); letter-spacing: -.026em; }
+.beta p { max-width: 34em; margin: 14px auto 0; color: var(--muted); }
+.beta .join { display: inline-block; margin-top: 28px; padding: 13px 30px; background: var(--ink); color: var(--paper); border: 1px solid #b39a6c; text-decoration: none; }
+.beta .thanks { color: var(--ink); font: 400 20px/1.4 var(--serif); }
+.progress { width: min(420px,100%); margin: 30px auto 0; }
+.progress progress { display: block; width: 100%; height: 10px; border: 0; appearance: none; -webkit-appearance: none; background: var(--rule); }
+.progress progress::-webkit-progress-bar { background: var(--rule); }
+.progress progress::-webkit-progress-value { background: #997b46; }
+.progress progress::-moz-progress-bar { background: #997b46; }
 @media (max-width: 680px) {
   .hero { padding-top: 78px; padding-bottom: 48px; }
   .wordmark { width: min(100%,520px); margin-bottom: 34px; }
@@ -110,6 +121,7 @@ h1,h2,p,figure { margin: 0; }
   <p class="headline">A moment of quiet.</p>
   <p class="intro">An interactive koi pond for iPhone and iPad.</p>
   <p class="release">Coming soon to the App Store</p>
+  <p class="hero-join"><a href="#beta">Join the beta</a></p>
 </section>
 <section class="gallery" aria-label="The pond">
   <figure class="garden">
@@ -126,6 +138,17 @@ h1,h2,p,figure { margin: 0; }
 
   </div>
 </section>
+<section class="beta" id="beta" aria-labelledby="beta-title">
+  <h2 id="beta-title">Help test the pond.</h2>
+  <p>We’re looking for 75 beta testers with an iPhone or iPad running iOS 18 or later. Get Apple’s free TestFlight app, then open the invitation.</p>
+  <div class="progress" hidden>
+    <progress max="75" value="0" aria-labelledby="count"></progress>
+    <p id="count"></p>
+  </div>
+  <a class="join" href="https://testflight.apple.com/join/1us1vhY4" target="_blank" rel="noopener">Join the beta</a>
+  <p class="thanks" role="status" hidden>Thanks for signing up. TestFlight will take it from here.</p>
+  <p>The first $5,000 of proceeds (and therefore, I expect ALL of the proceeds 😂) will go to the <a href="https://netrf.org/" target="_blank" rel="noopener">Neuroendocrine Tumor Research Foundation</a>.</p>
+</section>
 <footer class="footer">
   <p class="principles">No scores. No ads. No account.</p>
   <p>© 2026 Robert Skinner</p>
@@ -136,6 +159,15 @@ h1,h2,p,figure { margin: 0; }
 </footer>
 </main>
 <script>
+// The tester count shown in App Store Connect, updated by hand. null hides the bar.
+const TESTERS = 14;
+if (TESTERS !== null) {
+  const box = document.querySelector(".progress");
+  box.querySelector("progress").value = TESTERS;
+  box.querySelector("p").textContent = `${TESTERS} of 75 beta testers have signed up`;
+  box.hidden = false;
+}
+document.querySelector(".join").addEventListener("click", () => { document.querySelector(".thanks").hidden = false; });
 (() => {
   const videos = [...document.querySelectorAll("video")];
   const button = document.querySelector(".motion");
